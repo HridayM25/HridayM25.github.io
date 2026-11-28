@@ -7,8 +7,6 @@ redirect_from:
   - /about.html
 ---
 
-I am an MSc student at the University of Alberta, very fortunate to be advised by Prof. Matthew Taylor. I am interested in imitation learning, multiagent systems and mean field games.
-
-## Survey on Imitation Learning coming soon!
+I am an MSc student supervised by Matthew Taylor. I am interested in continual learning, partial observability and memory in RL agents.
 
 ### Website under construction, please refer to this page for all the information

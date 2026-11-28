@@ -1,16 +1,13 @@
-# main links links
+# main links
 main:
-    
-    - title : "Home"
-      url: /
-  # - title: "Research"
-  #   url: /research/
-        
-  # - title: "Blog Posts"
-  #   url: /blogs/
-    
-  # - title: "CV"
-  #   url: /cv/
-  
-  # - title: "Hackathons"
-  #   url: /hackathons/
+  - title: "Home"
+    url: /
+
+  - title: "Publications"
+    url: /publications/
+
+  - title: "Blogs"
+    url: /blogs/
+
+  - title: "Misc"
+    url: /misc/
